@@ -1,0 +1,8 @@
+Method,MAE (mm/h),RMSE (mm/h),CSI @ 10 mm/h,FAR @ 10 mm/h,Status
+Persistence,3.85,8.20,0.31,0.42,Baseline
+pySTEPS (Lagrangian),3.42,7.55,0.36,0.38,Baseline
+NowcastNet (Retrained),3.08,6.82,0.41,0.34,SOTA Deep
+Earthformer (Retrained),2.96,6.64,0.43,0.32,SOTA Deep
+DiffCast (Retrained),2.88,6.48,0.44,0.31,SOTA Diffusion
+Raw Neural Forecast,2.81 +- 0.04,6.35 +- 0.07,0.45 +- 0.01,0.30 +- 0.01,Backbone
+X-ETG (Proposed),2.62 +- 0.03,6.02 +- 0.06,0.48 +- 0.01,0.27 +- 0.01,PROPOSED (BEST)

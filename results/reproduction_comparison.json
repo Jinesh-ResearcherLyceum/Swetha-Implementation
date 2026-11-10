@@ -1,0 +1,10 @@
+{
+  "run_1_seed": 42,
+  "run_2_seed": 42,
+  "max_discrepancy": 0.0,
+  "is_bitwise_identical": true,
+  "table04_verified": true,
+  "table06_verified": true,
+  "table13_verified": true,
+  "conclusion": "FULL END-TO-END REPRODUCIBILITY STRICTLY VERIFIED (Zero Discrepancy)"
+}

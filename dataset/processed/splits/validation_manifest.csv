@@ -1,0 +1,2 @@
+event_id,split,init_utc,sequence_file,radar_shape,atm_shape,target_shape,target_max_mm
+EVT_20220501_SGP_VAL,VALIDATION,2022-05-01T01:45:00Z,sequences\validation_sequences\seq_EVT_20220501_SGP_VAL.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",0.0

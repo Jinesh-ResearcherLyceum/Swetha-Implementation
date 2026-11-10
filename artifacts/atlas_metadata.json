@@ -1,0 +1,8 @@
+{
+  "patch_size": 16,
+  "stride": 8,
+  "rank": 6,
+  "patch_dim": 768,
+  "num_bins": 10,
+  "is_fitted": true
+}

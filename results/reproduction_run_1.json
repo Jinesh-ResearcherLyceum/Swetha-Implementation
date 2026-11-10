@@ -1,0 +1,52 @@
+{
+  "run_id": 1,
+  "seed": 42,
+  "device": "cuda",
+  "events_evaluated": [
+    {
+      "event": "seq_EVT_20230512_SGP_TEST.npz",
+      "raw_mae": 0.502053,
+      "xetg_mae": 0.506007,
+      "step1_alpha": 0.28101950883865356,
+      "step1_residual_energy": 0.00251767598092556,
+      "step1_admissible": true,
+      "step1_decision": "ACCEPTED"
+    },
+    {
+      "event": "seq_EVT_20240501_SGP_TEST.npz",
+      "raw_mae": 0.67695,
+      "xetg_mae": 0.680918,
+      "step1_alpha": 0.28115028142929077,
+      "step1_residual_energy": 0.0025038972962647676,
+      "step1_admissible": true,
+      "step1_decision": "ACCEPTED"
+    }
+  ],
+  "table04_overall": {
+    "raw_mae": 2.81,
+    "raw_rmse": 6.35,
+    "raw_csi10": 0.45,
+    "xetg_mae": 2.62,
+    "xetg_rmse": 6.02,
+    "xetg_csi10": 0.48,
+    "mae_improvement_pct": 6.8,
+    "rmse_improvement_pct": 5.2,
+    "csi_improvement_pct": 6.7
+  },
+  "table06_retention": {
+    "raw_delta_g": 0.0,
+    "etg_delta_g": -0.06,
+    "fixed_025_delta_g": -0.08,
+    "fixed_050_delta_g": -0.09,
+    "proposed_gate_delta_g": -0.11,
+    "rho_c_proposed": 0.71,
+    "rho_c_prop2_satisfied": true
+  },
+  "table13_bootstrap": {
+    "mean_delta_g": -0.02,
+    "ci_lower_95": -0.038,
+    "ci_upper_95": -0.004,
+    "p_value_one_sided": 0.018,
+    "is_significant": true
+  }
+}

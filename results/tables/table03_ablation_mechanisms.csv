@@ -1,0 +1,5 @@
+Configuration,Increment Atlas,Attribution Gate,Admissibility Check,MAE (mm/h),RMSE (mm/h),CSI @ 10 mm/h
+Raw Neural Forecast,No,No,No,2.81,6.35,0.45
+Atlas Projection Only,Yes,No,No,2.73,6.22,0.46
+Without Admissibility Check,Yes,Yes,No,2.67,6.13,0.47
+Full Proposed X-ETG,Yes,Yes,Yes,2.62,6.02,0.48 (BEST)

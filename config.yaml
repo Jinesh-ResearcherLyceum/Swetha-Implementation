@@ -1,0 +1,77 @@
+# Explainable Closed-Loop Transition Geometry (X-ETG) Configuration
+
+project:
+  name: "X-ETG Precipitation Nowcasting"
+  seed: 42
+  device: "cuda"
+
+paths:
+  data_raw: "dataset/raw"
+  data_processed: "dataset/processed"
+  sequences_dir: "dataset/processed/sequences"
+  splits_dir: "dataset/processed/splits"
+  checkpoints_dir: "checkpoints"
+  results_dir: "results"
+  tables_dir: "results/tables"
+  figures_dir: "results/figures"
+  predictions_dir: "results/predictions"
+  audit_dir: "results/audit"
+  logs_dir: "logs"
+
+dataset:
+  domain: "SGP"  # Southern Great Plains (KTLX, KVNX)
+  grid_size: [128, 128]
+  spatial_resolution_km: 1.0
+  temporal_resolution_min: 15
+  history_frames: 8     # 2 hours history
+  forecast_steps: 12    # 3 hours horizon
+  radar_channels: ["Z_H", "Z_DR", "K_DP"]
+  era5_channels: 72
+
+models:
+  backbone: "ConvLSTM"   # Primary backbone: ConvLSTM, alternative: UNet3D
+  hidden_channels: 64
+  num_layers: 2
+  kernel_size: 3
+  unet3d:
+    base_channels: 32
+
+atlas:
+  num_severity_bins: 10
+  bin_width: 0.10
+  patch_size: 16
+  overlap_stride: 8
+  rank_threshold_energy: 0.95
+  max_subspace_dimension: 32
+
+attribution:
+  method: "IntegratedGradients_JVP"
+  num_quadrature_steps: 16
+  num_driver_groups: 7
+  groups:
+    g1: "Reflectivity history (Z_H)"
+    g2: "Differential reflectivity history (Z_DR)"
+    g3: "Specific differential phase history (K_DP)"
+    g4: "ERA5 Temperature & Humidity"
+    g5: "ERA5 Winds & Geopotential"
+    g6: "Convective Instability & Shear (CAPE, shear)"
+    g7: "Atmospheric Moisture (PW / TCWV)"
+
+gates:
+  retention_gate:
+    beta: 8.5
+    tau_0: 0.48
+    frozen: true
+  reliability_gate:
+    tau_rel: 0.65
+    action: "atlas_projection"
+
+reconstruction:
+  method: "overlap_add"
+  window: "hann"
+
+physical_checks:
+  max_reflectivity_dbz: 75.0
+  min_reflectivity_dbz: -10.0
+  max_precip_rate_mm_h: 200.0
+

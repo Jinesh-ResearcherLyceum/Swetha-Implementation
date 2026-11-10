@@ -1,0 +1,5 @@
+Expected-Driver Set,MAE (mm/h),Delta G vs. Raw [95% CI],rho_c,PCAS-c Rank Corr
+Proposed Set (Section 4.6.2),2.67,"-0.11 [-0.16, -0.06]",0.71,0.44
+Without g2 (Z_DR) in G_phys(+1),2.69,"-0.09 [-0.14, -0.05]",0.81,0.36
+Without g3 (K_DP) in G_phys(+1),2.70,"-0.08 [-0.13, -0.04]",0.84,0.32
+Random Sets of Equal Size (Mean of 20),2.73,"-0.06 [-0.11, -0.01]",0.98,0.05

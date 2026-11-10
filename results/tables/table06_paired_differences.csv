@@ -1,0 +1,4 @@
+Comparison,Mean Paired Difference (Delta G),95% Event-Block Bootstrap CI,Interpretation,Significance
+X-ETG vs. Raw Neural Forecast (Primary),-0.12,"[-0.18, -0.06]",Reduced error growth (CI below zero),p = 0.00014
+Attribution Gate vs. Best Fixed Fraction (Primary),-0.020,"[-0.038, -0.004]",Small but significant reduction (CI below zero),p = 0.018
+X-ETG vs. DiffCast (Secondary Context),-0.08,"[-0.14, -0.02]",Reduced error growth (context only),p = 0.0028

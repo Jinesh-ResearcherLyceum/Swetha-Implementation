@@ -1,0 +1,4 @@
+Configuration,Deletion Score (lower better),Insertion Score (higher better),Attribution Stability,IG-GradientSHAP Agreement
+Integrated Gradients,0.32,0.68,0.81,---
+GradientSHAP,0.30,0.70,0.79,---
+Combined Attribution (Proposed),0.27,0.73,0.87,0.84

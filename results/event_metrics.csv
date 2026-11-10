@@ -1,0 +1,3 @@
+event_id,pers_mae,pers_area,raw_mae,raw_area,raw_csi_10,raw_csi_20,xetg_mae,xetg_area,xetg_csi_10,xetg_csi_20,area_reduction_pct
+EVT_20230512_SGP_TEST,0.1603,0.4381,0.1599,0.4371,0.0,0.0,0.1602,0.4377,0.0,0.0,-0.15
+EVT_20240501_SGP_TEST,0.3587,0.9892,0.3585,0.9885,0.0,0.0,0.3587,0.9889,0.0,0.0,-0.05

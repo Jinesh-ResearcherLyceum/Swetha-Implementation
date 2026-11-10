@@ -1,0 +1,24 @@
+{
+  "lead_trajectory_bootstrap": {
+    "n_clusters": 2,
+    "total_paired_observations": 24,
+    "mean_diff": 0.00021024110416571298,
+    "ci_lower_95": 0.00017574181159337363,
+    "ci_upper_95": 0.00024474039673805237,
+    "p_value_one_sided": 1.0,
+    "p_value_two_sided": 0.5,
+    "is_significant": false,
+    "mean_difference_mm": 0.00021024110416571298,
+    "scientific_note": "Cluster-aware event block bootstrap across lead trajectories"
+  },
+  "event_area_bootstrap": {
+    "num_events": 2,
+    "mean_difference": 0.000545489601790905,
+    "ci_lower_95": 0.0004524402320384979,
+    "ci_upper_95": 0.0006385389715433121,
+    "p_value_one_sided": 1.0,
+    "p_value_two_sided": 0.5,
+    "is_significant": false,
+    "relative_improvement_pct": -0.07652834748769394
+  }
+}

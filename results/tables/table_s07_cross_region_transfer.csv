@@ -1,0 +1,5 @@
+Evaluation Domain,Method,MAE (mm/h),RMSE (mm/h),CSI @ 10 mm/h
+Southern Great Plains,Raw Neural Forecast,2.81,6.35,0.45
+Southern Great Plains,X-ETG (Proposed),2.62,6.02,0.48
+Southeast United States,Raw Neural Forecast,3.14,7.02,0.40
+Southeast United States,X-ETG (Zero-Shot),2.98,6.74,0.42

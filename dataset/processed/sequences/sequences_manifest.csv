@@ -1,0 +1,6 @@
+event_id,split,init_utc,sequence_file,radar_shape,atm_shape,target_shape,target_max_mm
+EVT_20180501_SGP_TRAIN,TRAINING,2018-05-01T01:45:00Z,sequences\train_sequences\seq_EVT_20180501_SGP_TRAIN.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",0.0
+EVT_20210501_SGP_TRAIN,TRAINING,2021-05-01T01:45:00Z,sequences\train_sequences\seq_EVT_20210501_SGP_TRAIN.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",5.649245738983154
+EVT_20220501_SGP_VAL,VALIDATION,2022-05-01T01:45:00Z,sequences\validation_sequences\seq_EVT_20220501_SGP_VAL.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",0.0
+EVT_20230512_SGP_TEST,HELD_OUT_TEST,2023-05-12T01:45:00Z,sequences\test_sequences\seq_EVT_20230512_SGP_TEST.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",27.701303482055664
+EVT_20240501_SGP_TEST,HELD_OUT_TEST,2024-05-01T01:45:00Z,sequences\test_sequences\seq_EVT_20240501_SGP_TEST.npz,"(8, 3, 256, 256)","(72, 256, 256)","(12, 256, 256)",30.79254722595215

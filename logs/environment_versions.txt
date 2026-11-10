@@ -1,0 +1,15 @@
+================================================================================
+X-ETG REPRODUCIBILITY ENVIRONMENT & SYSTEM SPECIFICATION
+================================================================================
+
+[SYSTEM & HARDWARE PLATFORM]
+  OS Platform          : Windows-11-10.0.26100-SP0
+  Processor            : AMD64 Family 25 Model 104 Stepping 1, AuthenticAMD
+  Python Version       : 3.12.4
+
+[GPU ACCELERATOR SPECIFICATION]
+  CUDA Available       : True
+  CUDA Version         : 12.4
+  Device Name          : NVIDIA GeForce RTX 4050 Laptop GPU
+  Device Memory Total  : 6.00 GB GDDR6
+  cuDNN Version        : 90100

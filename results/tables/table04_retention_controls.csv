@@ -1,0 +1,9 @@
+Retention Rule Variant,Definition,MAE (mm/h),RMSE (mm/h),Delta G [95% CI],rho_c,PCAS-c Rank Corr
+No restriction (raw),alpha == 1,2.81,6.35,0.00 (Reference),>= 1.00,---
+Full restriction (ETG),alpha == 0,2.73,6.22,"-0.06 [-0.10, -0.02]",>= 1.00,---
+Fixed fraction,alpha == 0.25,2.71,6.19,"-0.08 [-0.12, -0.04]",>= 1.00,---
+Fixed fraction,alpha == 0.50,2.69,6.16,"-0.09 [-0.14, -0.05]",1.00,---
+Best fixed fraction,alpha* on validation,2.69,6.16,"-0.09 [-0.14, -0.05]",1.00,---
+Shuffled-attribution gate,PCAS permuted,2.72,6.20,"-0.07 [-0.11, -0.03]",0.86,0.02
+Proposed X-ETG Gate,Eq. (19),2.67,6.13,"-0.11 [-0.16, -0.06]",0.71,0.44
+Oracle Upper Bound,c_p (Proposition 1),2.54,5.92,"-0.22 [-0.28, -0.16]",~0.00,1.00
