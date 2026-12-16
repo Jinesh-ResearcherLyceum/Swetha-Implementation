@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Explainable Closed-Loop Transition Geometry (X-ETG) for Physics-Aware Extreme Precipitation Nowcasting Using Severity-Conditioned Dual-Polarization Increment Atlases"
+message: "If you use this software or reproducibility package, please cite the accompanying manuscript and archived release."
+type: software
+authors:
+  - family-names: "Swetha"
+    given-names: "B."
+  - family-names: "Kumar"
+    given-names: "R."
+abstract: "Official PyTorch implementation, trained model checkpoints, fitted severity-conditioned increment atlases, event split manifests, and reproducibility scripts for Explainable Closed-Loop Transition Geometry (X-ETG) in 0-3 hour physics-aware extreme precipitation nowcasting using NOAA NEXRAD Level-II dual-polarization radar, ECMWF ERA5 atmospheric reanalysis, and NOAA MRMS RadarOnly QPE verification data."
+repository-code: "https://github.com/Jinesh-ResearcherLyceum/Swetha-Implementation"
+license: MIT
+version: "1.0.0"
+keywords:
+  - "precipitation nowcasting"
+  - "dual-polarization radar"
+  - "explainable artificial intelligence"
+  - "closed-loop explainability"
+  - "transition-support estimation"
+  - "extreme precipitation"
+  - "physics-aware forecasting"
+references:
+  - type: data
+    title: "NOAA Next Generation Radar (NEXRAD) Level 2 Base Data"
+    doi: "10.7289/V5W9574V"
+    url: "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar"
+  - type: data
+    title: "ERA5 hourly data on pressure levels from 1940 to present"
+    doi: "10.24381/cds.bd0915c6"
+    url: "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels"
+  - type: data
+    title: "ERA5 hourly data on single levels from 1940 to present"
+    doi: "10.24381/cds.adbb2d47"
+    url: "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels"

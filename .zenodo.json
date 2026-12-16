@@ -1,0 +1,48 @@
+{
+  "title": "Explainable Closed-Loop Transition Geometry (X-ETG) for Physics-Aware Extreme Precipitation Nowcasting Using Severity-Conditioned Dual-Polarization Increment Atlases",
+  "description": "Official PyTorch implementation, trained model checkpoints, fitted severity-conditioned increment atlases, event split manifests, and reproducibility scripts for Explainable Closed-Loop Transition Geometry (X-ETG) in 0-3 hour physics-aware extreme precipitation nowcasting using NOAA NEXRAD Level-II dual-polarization radar, ECMWF ERA5 atmospheric reanalysis, and NOAA MRMS RadarOnly QPE verification data.",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Swetha, B."
+    },
+    {
+      "name": "Kumar, R."
+    }
+  ],
+  "keywords": [
+    "precipitation nowcasting",
+    "dual-polarization radar",
+    "explainable artificial intelligence",
+    "closed-loop explainability",
+    "transition-support estimation",
+    "extreme precipitation",
+    "physics-aware forecasting",
+    "NEXRAD",
+    "ERA5",
+    "MRMS"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.7289/V5W9574V",
+      "relation": "cites",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.24381/cds.bd0915c6",
+      "relation": "cites",
+      "resource_type": "dataset"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.24381/cds.adbb2d47",
+      "relation": "cites",
+      "resource_type": "dataset"
+    }
+  ]
+}

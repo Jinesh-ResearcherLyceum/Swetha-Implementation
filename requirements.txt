@@ -1,7 +1,6 @@
 # Core Deep Learning Framework
 torch>=2.0.0
 torchvision>=0.15.0
-torchaudio>=2.0.0
 
 # Scientific Computing & Data Processing
 numpy>=1.24.0
@@ -14,6 +13,8 @@ xarray>=2023.1.0
 netCDF4>=1.6.0
 h5py>=3.8.0
 zarr>=2.14.0
+gcsfs>=2023.1.0
+arm-pyart>=1.14.0
 
 # Visualization & Image Utilities
 matplotlib>=3.7.0
